@@ -1,0 +1,54 @@
+# 🛒 **fBay Shop**
+
+> 온라인 쇼핑몰&nbsp; **이베이(eBay)** 를 모티브로 한 실시간 경매 쇼핑몰 API 서버입니다.  
+
+&nbsp;
+
+
+## 🛠️ **사용 기술**
+* Java
+* Spring
+* Gradle
+* Mybatis
+* MySQL
+* Nginx
+* Spock
+* Jenkins
+* Docker
+
+&nbsp;  
+&nbsp;  
+
+## ✅ **주요 기능**
+
+* 판매자 상품 등록(경매 시작가, 즉시 구매가)
+* 실시간 경매 진행, 구매자 경매 입찰(자동 입찰, 단발 입찰)
+* 상품 즉시 구매
+* 가격 제의, 거절에 따른 재협상
+* 구매자, 판매자 평가
+
+&nbsp;  
+
+자세한 내용은 Wiki 문서 참고
+
+&nbsp;  
+&nbsp;  
+
+## 📌 서버 구성
+
+&nbsp;
+&nbsp;
+
+## ⚙️ CI/CD 파이프라인
+
+
+&nbsp;
+&nbsp;
+
+
+## 💾 ERD 설계
+
+&nbsp;
+&nbsp;
+
+
