@@ -34,6 +34,11 @@
 &nbsp;  
 &nbsp;  
 
+## 💾 ERD 설계
+
+&nbsp;
+&nbsp;
+
 ## 📌 서버 구성
 
 &nbsp;
@@ -41,12 +46,6 @@
 
 ## ⚙️ CI/CD 파이프라인
 
-
-&nbsp;
-&nbsp;
-
-
-## 💾 ERD 설계
 
 &nbsp;
 &nbsp;
