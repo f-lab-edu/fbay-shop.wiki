@@ -9,10 +9,11 @@
 * Java
 * Spring
 * Gradle
+* Spock
 * Mybatis
 * MySQL
 * Nginx
-* Spock
+
 * Jenkins
 * Docker
 
