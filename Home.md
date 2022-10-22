@@ -30,7 +30,7 @@
 
 &nbsp;  
 
-자세한 내용은 Wiki 문서 참고
+자세한 내용은 [Wiki - 01. UseCase](https://github.com/f-lab-edu/fbay-shop/wiki/01.-Use-Case) 문서 참고
 
 &nbsp;  
 &nbsp;  
