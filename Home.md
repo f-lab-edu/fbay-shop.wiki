@@ -6,12 +6,12 @@
 
 
 ## 🛠️ **사용 기술**
-* Java
-* Spring
+* Java11
+* Spring Boot
 * Gradle
 * Spock
 * Mybatis
-* MySQL
+* MySQL8
 * Nginx
 
 * Jenkins
