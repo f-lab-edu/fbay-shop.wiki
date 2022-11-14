@@ -48,8 +48,7 @@
 
 ### 전체 ERD
 
-<!--<img width="1318" alt="전체 ERD" src="https://user-images.githubusercontent.com/44764521/201600930-271d5113-33c9-4d1a-8ab9-3173f148d056.png">-->
-<img width="1050" alt="전체 ERD" src="https://user-images.githubusercontent.com/44764521/201600930-271d5113-33c9-4d1a-8ab9-3173f148d056.png">
+<img width="1000" alt="전체 ERD" src="https://user-images.githubusercontent.com/44764521/201602315-0cc25935-900e-46e1-b36f-775ec33a1a85.png">
 
 자세한 내용은 [Wiki - 03. ERD](https://github.com/f-lab-edu/fbay-shop/wiki/03.-ERD) 문서 참고
 
